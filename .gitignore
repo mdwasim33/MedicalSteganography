@@ -1,0 +1,101 @@
+cat > .gitignore <<'EOF'
+# ================================
+# Python
+# ================================
+_pycache_/
+*.py[cod]
+*$py.class
+*.so
+
+# ================================
+# Virtual Environments
+# ================================
+.venv/
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# ================================
+# Environment / Secrets
+# ================================
+.env
+.env.*
+!.env.example
+
+# ================================
+# Packaging
+# ================================
+build/
+dist/
+*.egg-info/
+.eggs/
+wheels/
+pip-wheel-metadata/
+
+# ================================
+# Testing / Coverage
+# ================================
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+
+# ================================
+# Type Checking / Linters
+# ================================
+.mypy_cache/
+.pyre/
+.ruff_cache/
+
+# ================================
+# Jupyter
+# ================================
+.ipynb_checkpoints/
+
+# ================================
+# IDE
+# ================================
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ================================
+# macOS / Windows
+# ================================
+.DS_Store
+Thumbs.db
+
+# ================================
+# Logs / Temporary Files
+# ================================
+*.log
+*.tmp
+*.temp
+
+# ================================
+# Local Databases
+# ================================
+*.db
+*.sqlite
+*.sqlite3
+
+# ================================
+# Machine Learning / Model Files
+# ================================
+*.pt
+*.pth
+*.ckpt
+*.onnx
+
+# ================================
+# Generated Data / Results
+# ================================
+output/
+outputs/
+results/
+temp/
+tmp/
+EOF
